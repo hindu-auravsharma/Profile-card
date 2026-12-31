@@ -14,3 +14,6 @@ A clean, modern, and minimal Profile Card component built with pure HTML5 and CS
 
 • HTML5 – Semantic structure for the card components.
 • CSS3 – Flexbox alignment, spacing, custom colors, and border-radius styling.
+
+**Live link**
+ https://hindu-auravsharma.github.io/Profile-card/
