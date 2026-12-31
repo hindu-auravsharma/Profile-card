@@ -1,0 +1,115 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwindfix</title>
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+            cursor: grab;
+        }
+
+        .Profile-card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 300px;
+            padding: 20px;
+            border-radius: 20px;
+            background: rgba(228, 200, 200, 0.25);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+
+            border: 1px solid rgba(237, 147, 147, 0.3);
+
+            box-shadow: 15px 8px 32px rgba(133, 104, 104, 0.1);
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        p {
+            text-align: center;
+            margin-top: 3px;
+        }
+
+        button {
+            font-size: 20px;
+            background: blue;
+            color: aliceblue;
+            border-radius: 12px;
+            border: none;
+            width: 100%;
+            padding: 20px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        h3 {
+            margin-bottom: 5px;
+        }
+
+
+        h4 {
+            margin-top: 5px;
+        }
+        .big:hover{
+             transform: scale(1.3);
+            
+        }
+        @media (max-width:400px) {
+          .Profile-card{
+            height: 100vh;
+            width: 100vw;
+          }
+           img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+          button{
+            background-color: brown;
+            padding: 8px;
+            font-size: 12px;
+            font-weight: 500;
+            width: 60% ;
+
+          }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="Profile-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHyZCeREvdADEzdvx4HOVcxm9-P8vtzc9aD4xHO1gaIg&s=10"
+            alt="Bhagya pic" class="big">
+        <h3>Bhagya Sharma</h3>
+        <h4>Frontend Developer</h4>
+        <p>I love creating beautiful websites using HTML and CSS.</p>
+        <button>Contact</button>
+    </div>
+
+</body>
+
+</html>
+
